@@ -11,7 +11,7 @@
 </br>
 <div>
   <p>
-   Olá! Meu nome é Pedro, tenho 22 anos e sou formado em Análise e Desenvolvimento de Sistemas pelo Instituto Federal de São Paulo - São Carlos. 
+   Olá! Meu nome é Pedro, tenho 23 anos e sou formado em Análise e Desenvolvimento de Sistemas pelo Instituto Federal de São Paulo - São Carlos. 
     Sou desenvolvedor full stack, com experiência em projetos que envolvem ReactJS, React Native, Vue, Laravel, SailsJs, MySQL e mongoDb.</br>
     Tenho uma paixão especial pelo desenvolvimento front-end, onde me dedico a criar interfaces atrativas e funcionais, visando melhorar a experiência do usuário. 
     Valorizo bastante o trabalho em equipe e acredito que uma comunicação eficaz é fundamental para o sucesso de qualquer projeto.</br>
