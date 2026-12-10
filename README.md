@@ -11,12 +11,10 @@
 </br>
 <div>
   <p>
-   Olá! Meu nome é Pedro, tenho 23 anos e sou formado em Análise e Desenvolvimento de Sistemas pelo Instituto Federal de São Paulo - São Carlos. 
-    Sou desenvolvedor full stack, com experiência em projetos que envolvem ReactJS, React Native, Vue, Laravel, SailsJs, MySQL e mongoDb.</br>
-    Tenho uma paixão especial pelo desenvolvimento front-end, onde me dedico a criar interfaces atrativas e funcionais, visando melhorar a experiência do usuário. 
-    Valorizo bastante o trabalho em equipe e acredito que uma comunicação eficaz é fundamental para o sucesso de qualquer projeto.</br>
-    Além das tecnologias mencionadas, possuo conhecimento em metodologias ágeis, Docker, Git, Orable e c#. Estou sempre em busca de desafios e aberto a aprender novas tecnologias.</br>
-    Agradeço por visitar meu perfil e estou disponível para oportunidades de conexão e colaboração na área de desenvolvimento de sistemas.
+    Sou o Pedro, desenvolvedor Full Stack formado em Análise e Desenvolvimento de Sistemas pelo IFSP - São Carlos. Gosto de atuar em todas as etapas do ciclo de desenvolvimento de software — desde a estruturação do banco de dados e backend até a entrega da interface final.</br>  
+  Tenho experiência com tecnologias como Node.js, Laravel, C#, Vue, React, React Native, bancos SQL e NoSQL, além de conhecimentos em Docker e AWS.</br>  
+  Valorizo o trabalho em equipe e a colaboração ativa, acreditando que a clareza na comunicação é fundamental para o sucesso dos projetos. Utilizo práticas ágeis para entregas eficientes e estou sempre aberto a novos aprendizados e desafios.</br>
+  Agradeço por visitar meu perfil e estou à disposição para conversarmos sobre como posso contribuir para o seu projeto!
   </p>
 </div>
 
